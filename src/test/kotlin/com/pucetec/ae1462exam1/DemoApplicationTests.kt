@@ -1,4 +1,4 @@
-package com.pucetec_josepinduisaca.students
+package com.pucetec.ae1462exam1
 
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest

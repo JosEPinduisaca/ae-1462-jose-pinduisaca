@@ -1,4 +1,4 @@
-package com.pucetec_josepinduisaca.students
+package com.pucetec.ae1462exam1
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
